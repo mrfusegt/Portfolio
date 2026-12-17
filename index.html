@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your Name — AI-built projects</title>
-<meta name="description" content="Portfolio showcase: Nikao AI CGI/VFX agency and Solefit performance footwear concept storefront.">
+<title>Creative Portfolio — From Product Ideas to Creative Experiences</title>
+<meta name="description" content="Creative development and visual execution: product ideas brought to life through visual storytelling, CGI/VFX, advertising creatives, and digital experiences.">
 <meta name="theme-color" content="#020809">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,9 +38,9 @@
     font:16px/1.65 var(--sans);
     color:var(--text);
     background:
-      radial-gradient(1100px 620px at 50% -220px, rgba(168,85,247,.22), transparent 62%),
-      radial-gradient(820px 460px at 94% 6%, rgba(75,208,188,.12), transparent 60%),
-      radial-gradient(820px 460px at 4% 24%, rgba(99,102,241,.14), transparent 60%),
+      radial-gradient(1100px 620px at 50% -220px, rgba(168,85,247,.20), transparent 62%),
+      radial-gradient(820px 460px at 94% 6%, rgba(75,208,188,.11), transparent 60%),
+      radial-gradient(820px 460px at 4% 24%, rgba(99,102,241,.13), transparent 60%),
       var(--bg);
     -webkit-font-smoothing:antialiased;
     overflow-x:hidden;
@@ -58,7 +58,7 @@
   }
   main,header,footer{position:relative;z-index:1}
 
-  h1,h2,h3{font-family:var(--display);line-height:1.05;letter-spacing:-.035em;margin:0;font-weight:700}
+  h1,h2,h3{font-family:var(--display);line-height:1.06;letter-spacing:-.035em;margin:0;font-weight:700}
   p{margin:0}
   a{color:inherit}
   :focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:6px}
@@ -101,7 +101,7 @@
 
   /* ---------- Hero ---------- */
   .hero{
-    position:relative;min-height:min(96svh,940px);
+    position:relative;min-height:min(96svh,950px);
     display:grid;place-items:center;overflow:hidden;
     padding:104px 0 96px;isolation:isolate;
   }
@@ -112,23 +112,26 @@
   .aurora.a{
     width:560px;height:560px;top:-180px;left:-100px;
     background:radial-gradient(circle,#7c3aed 0%,transparent 70%);
-    opacity:.55;animation:float1 20s ease-in-out infinite;
+    opacity:.50;animation:float1 20s ease-in-out infinite;
   }
   .aurora.b{
     width:480px;height:480px;bottom:-200px;right:-80px;
     background:radial-gradient(circle,#4BD0BC 0%,transparent 70%);
-    opacity:.34;animation:float2 24s ease-in-out infinite;
+    opacity:.30;animation:float2 24s ease-in-out infinite;
   }
   .aurora.c{
     width:400px;height:400px;top:26%;right:18%;
     background:radial-gradient(circle,#d946ef 0%,transparent 70%);
-    opacity:.28;animation:float3 28s ease-in-out infinite;
+    opacity:.24;animation:float3 28s ease-in-out infinite;
   }
   @keyframes float1{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(60px,40px) scale(1.08)}}
   @keyframes float2{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-50px,-30px) scale(1.06)}}
   @keyframes float3{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-30px,50px) scale(1.1)}}
 
-  #orb{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+  #orb{
+    position:absolute;inset:0;width:100%;height:100%;
+    z-index:1;pointer-events:none;opacity:.88;
+  }
   .hero-inner{position:relative;z-index:2;text-align:center}
 
   .eyebrow{
@@ -136,46 +139,35 @@
     font:600 .72rem/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;
     color:#c9d5f2;padding:8px 16px;
     border:1px solid rgba(75,208,188,.32);border-radius:999px;
-    background:rgba(75,208,188,.07);
-    margin-bottom:28px;
+    background:rgba(2,8,9,.72);
+    margin-bottom:26px;
     box-shadow:0 0 30px -14px rgba(75,208,188,.9);
+    backdrop-filter:blur(8px);
   }
-  .pulse{width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan);animation:pulse 2s ease-in-out infinite}
-  @keyframes pulse{50%{opacity:.35;transform:scale(.75)}}
 
   .hero h1{
-    font-size:clamp(2.7rem,8vw,4.9rem);
+    font-size:clamp(2.45rem,7.2vw,4.5rem);
     font-weight:700;
     letter-spacing:-.045em;
-    text-shadow:0 4px 60px rgba(2,8,9,.9);
+    text-shadow:0 4px 40px rgba(2,8,9,.95),0 0 28px rgba(2,8,9,.95);
   }
   .grad{
     background:var(--grad);
     -webkit-background-clip:text;background-clip:text;color:transparent;
-    filter:drop-shadow(0 0 34px rgba(168,85,247,.5));
+    filter:drop-shadow(0 0 30px rgba(168,85,247,.45));
   }
 
-  .type-line{
-    margin-top:20px;
-    font:600 clamp(.9rem,2.2vw,1.06rem)/1.5 var(--mono);
-    color:#b9c6e6;min-height:1.5em;
+  .lead{
+    margin:20px auto 0;max-width:590px;color:#c2cbe4;font-size:1.05rem;
+    text-shadow:0 2px 24px rgba(2,8,9,.98);
   }
-  .type-caret{
-    display:inline-block;width:9px;height:1.05em;
-    background:var(--cyan);box-shadow:0 0 12px var(--cyan);
-    vertical-align:-.18em;margin-left:4px;
-    animation:blink 1s steps(1) infinite;
-  }
-  @keyframes blink{50%{opacity:0}}
 
-  .lead{margin:20px auto 0;max-width:560px;color:var(--muted);font-size:1.05rem}
-
-  .hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:38px}
+  .hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:36px}
 
   .btn{
     display:inline-flex;align-items:center;gap:9px;
-    padding:14px 26px;border-radius:12px;
-    font-weight:600;font-size:.95rem;text-decoration:none;
+    padding:14px 24px;border-radius:12px;
+    font-weight:600;font-size:.94rem;text-decoration:none;
     transition:transform .16s,box-shadow .16s,border-color .16s,background .16s;
   }
   .btn:hover{transform:translateY(-2px)}
@@ -188,26 +180,32 @@
   }
   .btn-ghost{
     border:1px solid var(--border-hi);color:var(--text);
-    background:rgba(168,85,247,.05);
+    background:rgba(2,8,9,.66);
+    backdrop-filter:blur(8px);
   }
-  .btn-ghost:hover{border-color:var(--violet);background:rgba(168,85,247,.12)}
+  .btn-ghost:hover{border-color:var(--violet);background:rgba(168,85,247,.16)}
 
   .hero-meta{
-    display:flex;gap:28px;justify-content:center;flex-wrap:wrap;
-    margin-top:42px;padding-top:26px;
+    display:flex;gap:30px;justify-content:center;flex-wrap:wrap;
+    margin-top:44px;padding-top:26px;
     border-top:1px solid var(--border);
   }
-  .hero-meta div{display:flex;flex-direction:column;gap:4px;align-items:center}
-  .hero-meta b{font-family:var(--mono);font-size:.86rem;letter-spacing:.06em;color:var(--text)}
-  .hero-meta span{font:500 .68rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .hero-meta div{display:flex;flex-direction:column;gap:5px;align-items:center;max-width:230px}
+  .hero-meta b{font-family:var(--mono);font-size:.86rem;letter-spacing:.08em;color:var(--text);text-transform:uppercase}
+  .hero-meta span{font:500 .66rem/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 
   .scroll-hint{
-    position:absolute;bottom:24px;left:50%;transform:translateX(-50%);z-index:2;
+    position:absolute;bottom:22px;left:50%;transform:translateX(-50%);z-index:2;
     display:flex;flex-direction:column;align-items:center;gap:9px;
     font:600 10px/1 var(--mono);letter-spacing:.22em;color:var(--muted);text-transform:uppercase;
   }
-  .scroll-hint i{display:block;width:1px;height:40px;background:linear-gradient(var(--cyan),transparent);transform-origin:top;animation:drop 2s ease-in-out infinite}
+  .scroll-hint i{display:block;width:1px;height:38px;background:linear-gradient(var(--cyan),transparent);transform-origin:top;animation:drop 2s ease-in-out infinite}
   @keyframes drop{0%,100%{opacity:.25;transform:scaleY(.45)}50%{opacity:1;transform:scaleY(1)}}
+
+  @media (max-width:720px){
+    .hero-meta{gap:18px}
+    #orb{opacity:.72}
+  }
 
   /* ---------- Sections ---------- */
   .section{padding:96px 0;position:relative}
@@ -222,14 +220,14 @@
     background:var(--grad);box-shadow:0 0 14px var(--violet);
   }
   .sec-head h2{font-size:clamp(1.9rem,4.2vw,2.7rem);letter-spacing:-.04em}
-  .sec-head p{color:var(--muted);margin-top:12px;max-width:60ch;font-size:1.02rem}
+  .sec-head p{color:var(--muted);margin-top:12px;max-width:64ch;font-size:1.02rem}
 
   /* ---------- Showcase cards ---------- */
-  .showcase-list{display:flex;flex-direction:column;gap:24px}
+  .showcase-list{display:flex;flex-direction:column;gap:28px}
 
   .showcase{
     position:relative;
-    display:grid;grid-template-columns:1.06fr .94fr;
+    display:grid;grid-template-columns:1.02fr .98fr;
     border-radius:24px;overflow:hidden;
     border:1px solid var(--border);
     background:linear-gradient(180deg,#0a1020 0%,#05070d 100%);
@@ -262,7 +260,7 @@
   .showcase:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
 
   .showcase-media{
-    position:relative;min-height:390px;overflow:hidden;
+    position:relative;min-height:440px;overflow:hidden;
     background:
       radial-gradient(600px 400px at 30% 20%, rgba(168,85,247,.16), transparent 65%),
       linear-gradient(140deg,#0d1428,#060912);
@@ -270,14 +268,12 @@
   .showcase-media > a{
     position:absolute;inset:0;display:block;text-decoration:none;
   }
-  .showcase-media img,.showcase-media video{
+  .showcase-media img{
     width:100%;height:100%;object-fit:cover;display:block;
     transition:transform .65s cubic-bezier(.2,.7,.3,1),opacity .35s;
   }
   .showcase-media img{opacity:0}
   .showcase-media img.is-loaded{opacity:1}
-  .showcase-media video{position:absolute;inset:0;opacity:0}
-  .showcase-media video.is-playing{opacity:1}
   .showcase:hover .showcase-media img{transform:scale(1.045)}
 
   .media-tag{
@@ -285,7 +281,7 @@
     display:inline-flex;align-items:center;gap:7px;
     font:700 .65rem/1 var(--mono);letter-spacing:.1em;
     padding:7px 11px;border-radius:8px;
-    color:#eaf0ff;background:rgba(2,8,9,.72);
+    color:#eaf0ff;background:rgba(2,8,9,.74);
     border:1px solid rgba(75,208,188,.3);
     backdrop-filter:blur(10px);
   }
@@ -311,25 +307,43 @@
   }
 
   .showcase-content{
-    display:flex;flex-direction:column;justify-content:center;gap:16px;
-    padding:clamp(26px,4vw,46px);
+    display:flex;flex-direction:column;justify-content:center;gap:15px;
+    padding:clamp(26px,3.8vw,44px);
   }
   .showcase-meta{
     display:flex;align-items:center;gap:10px;flex-wrap:wrap;
-    font:600 .7rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);
+    font:600 .7rem/1.2 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--cyan);
   }
-  .showcase-meta .dot{width:4px;height:4px;border-radius:50%;background:var(--cyan);box-shadow:0 0 8px var(--cyan)}
-  .showcase h3{font-size:clamp(1.5rem,3vw,2.05rem);letter-spacing:-.04em}
+  .showcase h3{font-size:clamp(1.42rem,2.8vw,1.95rem);letter-spacing:-.04em}
   .showcase h3 a{text-decoration:none;transition:color .18s}
   .showcase:hover h3 a{color:#d8b4fe}
-  .showcase-desc{color:var(--muted);font-size:.98rem;max-width:46ch}
+  .showcase-desc{color:var(--muted);font-size:.96rem;max-width:48ch}
 
-  .tags{list-style:none;display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0}
-  .tags li{
+  .explore-block{
+    padding-top:12px;border-top:1px solid var(--border);
+    display:flex;flex-direction:column;gap:8px;
+  }
+  .explore-title{
+    font:700 .7rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--text);
+  }
+  .explore-list{
+    list-style:none;margin:0;padding:0;
+    display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;
+    font-size:.84rem;color:var(--muted);
+  }
+  .explore-list li{position:relative;padding-left:13px}
+  .explore-list li::before{
+    content:"";position:absolute;left:0;top:.55em;width:5px;height:5px;border-radius:50%;
+    background:var(--cyan);box-shadow:0 0 8px rgba(75,208,188,.8);
+  }
+
+  .caps-block{display:flex;flex-direction:column;gap:8px;margin-top:2px}
+  .caps-row{list-style:none;display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0}
+  .caps-row li{
     font:600 .69rem/1 var(--mono);letter-spacing:.03em;
-    padding:7px 11px;border-radius:8px;
-    background:rgba(168,85,247,.07);
-    border:1px solid rgba(168,85,247,.2);
+    padding:7px 10px;border-radius:8px;
+    background:rgba(168,85,247,.08);
+    border:1px solid rgba(168,85,247,.22);
     color:#cbb8f7;
   }
 
@@ -350,19 +364,20 @@
     .showcase.reverse .showcase-media{order:0}
     .showcase.reverse .showcase-content{order:1}
     .showcase-media{min-height:260px;height:260px}
-    .showcase-content{padding:26px 24px 30px}
+    .showcase-content{padding:26px 22px 30px}
+    .explore-list{grid-template-columns:1fr}
   }
 
-  /* ---------- Video Grid ---------- */
+  /* ---------- Creative Films Grid ---------- */
   .video-grid{
     display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
-    gap:20px;
+    grid-template-columns:repeat(auto-fit,minmax(310px,1fr));
+    gap:22px;
   }
   .video-card{
     background:linear-gradient(180deg,rgba(12,18,34,.92),rgba(5,8,14,.96));
     border:1px solid var(--border);
-    border-radius:16px;
+    border-radius:18px;
     overflow:hidden;
     transition:transform .22s,border-color .22s,box-shadow .22s;
   }
@@ -375,76 +390,115 @@
     position:relative;
     aspect-ratio:16/9;
     background:#000;
+    overflow:hidden;
   }
   .video-frame iframe{
     position:absolute;inset:0;
     width:100%;height:100%;
     border:0;
+    z-index:1;
   }
+  .video-fallback{
+    position:absolute;inset:0;z-index:2;
+    display:none;flex-direction:column;align-items:center;justify-content:center;
+    gap:10px;padding:20px;text-align:center;
+    background:radial-gradient(circle at 50% 45%,rgba(20,12,42,.92),rgba(2,8,9,.98));
+    color:var(--muted);font-size:.88rem;
+  }
+  .video-fallback.is-visible{display:flex}
+  .video-fallback a{
+    color:var(--cyan);font-weight:700;text-decoration:none;
+    padding:8px 14px;border-radius:9px;
+    border:1px solid rgba(75,208,188,.35);
+    background:rgba(75,208,188,.08);
+  }
+  .video-fallback a:hover{text-decoration:underline;background:rgba(75,208,188,.16)}
+
   .video-meta{
-    padding:16px 18px 18px;
-    display:flex;flex-direction:column;gap:6px;
+    padding:18px 20px 20px;
+    display:flex;flex-direction:column;gap:7px;
   }
-  .video-meta h3{font-size:1.05rem;letter-spacing:-.02em}
-  .video-meta p{color:var(--muted);font-size:.86rem}
+  .video-meta .film-num{
+    font:700 .66rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);
+  }
+  .video-meta h3{font-size:1.12rem;letter-spacing:-.025em}
+  .video-meta p{color:var(--muted);font-size:.88rem}
   .video-meta a{
     color:var(--cyan);font-weight:600;font-size:.82rem;
     text-decoration:none;margin-top:4px;
   }
   .video-meta a:hover{text-decoration:underline}
   .video-folder-cta{
-    display:flex;justify-content:center;margin-top:28px;
+    display:flex;justify-content:center;margin-top:30px;
   }
 
-  /* ---------- Terminal ---------- */
-  .terminal{
+  /* ---------- Creative Process ---------- */
+  .process-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:20px;
+  }
+  .process-card{
+    position:relative;
+    padding:28px 24px 26px;
+    border-radius:18px;
+    border:1px solid var(--border);
     background:linear-gradient(180deg,rgba(12,18,34,.92),rgba(5,8,14,.96));
-    border:1px solid var(--border);border-radius:18px;overflow:hidden;
-    box-shadow:0 40px 110px -52px rgba(168,85,247,.55),inset 0 1px 0 rgba(255,255,255,.04);
-    backdrop-filter:blur(16px);
+    display:flex;flex-direction:column;gap:12px;
+    overflow:hidden;
+    transition:transform .22s,border-color .22s,box-shadow .22s;
   }
-  .term-bar{
-    display:flex;align-items:center;gap:8px;padding:13px 18px;
-    border-bottom:1px solid var(--border);
-    background:rgba(168,85,247,.045);
+  .process-card::before{
+    content:"";
+    position:absolute;top:0;left:0;right:0;height:2px;
+    background:var(--grad);
+    opacity:.65;
   }
-  .tdot{width:10px;height:10px;border-radius:50%}
-  .tdot.r{background:#f472b6;box-shadow:0 0 10px #f472b6}
-  .tdot.o{background:var(--magenta);box-shadow:0 0 10px var(--magenta)}
-  .tdot.b{background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
-  .term-title{margin-left:10px;font:500 12px/1 var(--mono);color:var(--muted)}
-  .term-body{
-    margin:0;padding:22px 22px 26px;min-height:250px;
-    font:13px/1.85 var(--mono);color:#cdd7f0;
-    white-space:pre-wrap;overflow-wrap:anywhere;
+  .process-card:hover{
+    transform:translateY(-4px);
+    border-color:var(--border-hi);
+    box-shadow:0 30px 80px -44px rgba(168,85,247,.55);
   }
-  .t-prompt{color:var(--cyan)}
-  .t-cmd{color:#fff}
-  .t-out{color:var(--muted)}
-  .term-caret{
-    display:inline-block;width:8px;height:15px;
-    background:var(--magenta);box-shadow:0 0 10px var(--magenta);
-    vertical-align:-2px;animation:blink 1s steps(1) infinite;
+  .process-num{
+    font-family:var(--display);
+    font-size:1.9rem;font-weight:700;letter-spacing:-.04em;
+    background:var(--grad);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    line-height:1;
   }
+  .process-card h3{font-size:1.12rem;letter-spacing:-.02em}
+  .process-card p{color:var(--muted);font-size:.92rem}
 
   /* ---------- About ---------- */
-  .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:start}
-  .about-grid p{color:var(--muted);margin-top:16px}
-  .about-grid p:first-child{margin-top:0}
-  .skills{list-style:none;display:flex;flex-wrap:wrap;gap:9px;margin:0;padding:0}
+  .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
+  .about-copy p{color:#b7c0d9;margin-top:16px;font-size:1rem}
+  .about-copy p:first-child{margin-top:0;color:var(--text);font-size:1.06rem}
+  .skill-groups{display:flex;flex-direction:column;gap:22px}
+  .skill-group-label{
+    font:700 .7rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;
+    color:var(--cyan);margin-bottom:10px;
+  }
+  .skills{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
   .skills li{
-    font-size:.85rem;padding:10px 16px;border-radius:11px;
-    background:rgba(10,16,30,.7);
-    border:1px solid var(--border);
-    color:#c3cde8;
+    font-size:.85rem;padding:10px 15px;border-radius:11px;
+    background:rgba(168,85,247,.08);
+    border:1px solid rgba(168,85,247,.24);
+    color:#e2d9fb;
     transition:border-color .18s,background .18s,transform .18s;
   }
-  .skills li:hover{border-color:var(--border-hi);background:rgba(168,85,247,.08);transform:translateY(-1px)}
-  @media (max-width:760px){.about-grid{grid-template-columns:1fr;gap:30px}}
+  .skills li:hover{border-color:var(--border-hi);background:rgba(168,85,247,.14);transform:translateY(-1px)}
+  .skills.secondary li{
+    background:rgba(10,16,30,.7);
+    border:1px solid var(--border);
+    color:#aeb8d2;
+    font-size:.81rem;
+    padding:8px 13px;
+  }
+  @media (max-width:800px){.about-grid{grid-template-columns:1fr;gap:34px}}
 
   /* ---------- Contact ---------- */
   .contact{
-    text-align:center;padding:110px 0;
+    text-align:center;padding:112px 0;
     border-top:1px solid var(--border);border-bottom:1px solid var(--border);
     position:relative;overflow:hidden;
   }
@@ -454,8 +508,8 @@
     pointer-events:none;
   }
   .contact > *{position:relative}
-  .contact h2{font-size:clamp(2rem,5vw,3rem);letter-spacing:-.045em}
-  .contact p{color:var(--muted);margin:16px auto 0;max-width:480px}
+  .contact h2{font-size:clamp(2rem,4.8vw,3rem);letter-spacing:-.045em}
+  .contact p{color:var(--muted);margin:16px auto 0;max-width:500px;font-size:1.04rem}
   .contact .btn{margin-top:34px}
 
   footer{padding:36px 0;text-align:center;color:var(--muted);font-size:.85rem}
@@ -473,7 +527,7 @@
 </head>
 <body>
 
-<a class="skip" href="#work">Skip to featured work</a>
+<a class="skip" href="#work">Skip to selected work</a>
 <div class="progress" id="progress" aria-hidden="true"></div>
 
 <header class="nav">
@@ -481,8 +535,8 @@
     <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>YN</a>
     <nav aria-label="Main">
       <a href="#work">Work</a>
-      <a href="#videos">Videos</a>
-      <a href="#system">System</a>
+      <a href="#films">Films</a>
+      <a href="#process">Process</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -496,72 +550,87 @@
     <div class="aurora a" aria-hidden="true"></div>
     <div class="aurora b" aria-hidden="true"></div>
     <div class="aurora c" aria-hidden="true"></div>
+
     <canvas id="orb" aria-hidden="true"></canvas>
 
     <div class="hero-inner wrap">
-      <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>AI-native builder · 2026</p>
-      <h1>I build things<br><span class="grad">with AI</span>.</h1>
-      <p class="type-line"><span id="typed"></span><span class="type-caret" aria-hidden="true"></span></p>
-      <p class="lead">A focused showcase of AI-assisted builds — cinematic CGI/VFX web experiences and concept storefronts, engineered for speed.</p>
+      <p class="eyebrow">CREATIVE DEVELOPMENT · VISUAL EXECUTION</p>
+      <h1>From product ideas to<br><span class="grad">creative experiences.</span></h1>
+      <p class="lead">I develop creative concepts and bring products to life through visual storytelling, CGI/VFX, advertising creatives and digital experiences.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#work">Explore featured work</a>
-        <a class="btn btn-ghost" href="#videos">Watch video reel</a>
-        <a class="btn btn-ghost" href="#contact">Start a conversation</a>
+        <a class="btn btn-primary" href="#work">Explore selected work <span aria-hidden="true">↗</span></a>
+        <a class="btn btn-ghost" href="#films">Watch the showreel <span aria-hidden="true">↓</span></a>
+        <a class="btn btn-ghost" href="#contact">Have a project in mind? Let's talk <span aria-hidden="true">↗</span></a>
       </div>
       <div class="hero-meta">
-        <div><b>02</b><span>Featured builds</span></div>
-        <div><b>03</b><span>Video demos</span></div>
-        <div><b>LIVE ON VERCEL</b><span>Deployed</span></div>
+        <div><b>02</b><span>Selected Projects</span></div>
+        <div><b>03</b><span>Creative Films</span></div>
+        <div><b>INDEPENDENT CREATIVE PRACTICE</b><span>Building ideas into experiences.</span></div>
       </div>
     </div>
 
     <div class="scroll-hint" aria-hidden="true"><span>Scroll</span><i></i></div>
   </section>
 
-  <!-- ================= FEATURED WORK ================= -->
+  <!-- ================= SELECTED WORK ================= -->
   <section id="work" class="section">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="sec-label">Selected work</p>
-        <h2>Featured builds</h2>
-        <p>Two shipped experiences. Click any card to open the live site.</p>
+        <p class="sec-label">SELECTED WORK</p>
+        <h2>Ideas, brought to life.</h2>
+        <p>A selection of creative and digital projects exploring how products can be presented through visual storytelling and interactive experiences.</p>
       </div>
       <div id="showcase-list" class="showcase-list"></div>
-      <noscript><p style="color:var(--muted)">Enable JavaScript to see the featured projects.</p></noscript>
+      <noscript><p style="color:var(--muted)">Enable JavaScript to see the selected projects.</p></noscript>
     </div>
   </section>
 
-  <!-- ================= VIDEO REEL ================= -->
-  <section id="videos" class="section">
+  <!-- ================= CREATIVE FILMS ================= -->
+  <section id="films" class="section">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="sec-label">Video reel</p>
-        <h2>Project videos</h2>
-        <p>Demo videos from the portfolio Drive folder. Press play on any clip, or open the full folder in Google Drive.</p>
+        <p class="sec-label">VISUAL EXPERIMENTS</p>
+        <h2>Creative films &amp; visual explorations.</h2>
+        <p>A selection of motion-led experiments exploring product visuals, cinematic effects, animation and AI-assisted visual production.</p>
       </div>
       <div id="video-grid" class="video-grid"></div>
       <div class="video-folder-cta reveal">
         <a class="btn btn-ghost" href="https://drive.google.com/drive/folders/1mnljLQnYABrpxuk3wN2SPlNzKna7S0JB" target="_blank" rel="noopener noreferrer">
-          Open full folder in Google Drive <span aria-hidden="true">↗</span>
+          View full archive on Google Drive <span aria-hidden="true">↗</span>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- ================= SYSTEM / TERMINAL ================= -->
-  <section id="system" class="section">
+  <!-- ================= THE APPROACH ================= -->
+  <section id="process" class="section">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="sec-label">System log</p>
-        <h2>Inside the build</h2>
-        <p>A quick look at the stack and the featured releases.</p>
+        <p class="sec-label">THE APPROACH</p>
+        <h2>From brief to final execution.</h2>
+        <p>Every project starts with understanding the idea. The process then moves through creative exploration, direction and execution.</p>
       </div>
-      <div class="terminal reveal" id="terminal-box">
-        <div class="term-bar">
-          <span class="tdot r"></span><span class="tdot o"></span><span class="tdot b"></span>
-          <span class="term-title">~/portfolio — zsh</span>
-        </div>
-        <pre class="term-body" id="termBody" aria-label="Terminal output"></pre>
+      <div class="process-grid reveal">
+        <article class="process-card">
+          <span class="process-num">01</span>
+          <h3>Understand the brief</h3>
+          <p>Understand the product, the intended audience and what the brand wants to communicate.</p>
+        </article>
+        <article class="process-card">
+          <span class="process-num">02</span>
+          <h3>Explore creative directions</h3>
+          <p>Develop multiple visual approaches and explore different ways to present the product.</p>
+        </article>
+        <article class="process-card">
+          <span class="process-num">03</span>
+          <h3>Refine the concept</h3>
+          <p>Present the directions, discuss possibilities and develop the selected approach.</p>
+        </article>
+        <article class="process-card">
+          <span class="process-num">04</span>
+          <h3>Bring it to life</h3>
+          <p>Execute the concept through CGI/VFX, advertising creatives, websites and other digital formats.</p>
+        </article>
       </div>
     </div>
   </section>
@@ -570,24 +639,40 @@
   <section id="about" class="section">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="sec-label">Profile</p>
-        <h2>About the builder</h2>
+        <p class="sec-label">PROFILE</p>
+        <h2>About</h2>
       </div>
       <div class="about-grid reveal">
-        <div>
-          <p>I'm a builder who uses AI as a collaborator — for prototyping ideas fast, writing code, and exploring problems I wouldn't otherwise have time for. This page is where those experiments end up.</p>
-          <p>Replace this paragraph with your own story: what you're into, what you're learning, and what you want to build next.</p>
+        <div class="about-copy">
+          <p>I'm interested in the intersection of creativity, technology and visual communication.</p>
+          <p>My approach begins with understanding the product and the idea behind it. I explore different creative directions, look for interesting ways to present the product and then work towards turning the selected concept into a tangible experience.</p>
+          <p>From CGI/VFX and product films to advertising creatives and digital experiences, I enjoy exploring how different formats can bring an idea to life.</p>
+          <p>I see AI and technology as tools that expand creative possibilities. The idea, the thinking behind it and how it's executed remain at the centre of my work.</p>
         </div>
-        <ul class="skills">
-          <li>AI CGI / VFX</li>
-          <li>Next.js / Vercel</li>
-          <li>E-Commerce UI</li>
-          <li>Product Renders</li>
-          <li>Prompt Engineering</li>
-          <li>LLM APIs</li>
-          <li>Fast Prototyping</li>
-          <li>Creative Direction</li>
-        </ul>
+        <div class="skill-groups">
+          <div>
+            <p class="skill-group-label">Core Capabilities</p>
+            <ul class="skills">
+              <li>Creative Direction</li>
+              <li>CGI/VFX</li>
+              <li>Product Visuals</li>
+              <li>Advertising Creatives</li>
+              <li>Digital Experience Design</li>
+              <li>E-commerce UI</li>
+            </ul>
+          </div>
+          <div>
+            <p class="skill-group-label">Supporting Tools &amp; Technical</p>
+            <ul class="skills secondary">
+              <li>Prompt Engineering</li>
+              <li>AI-assisted Production</li>
+              <li>Next.js</li>
+              <li>Vercel</li>
+              <li>LLM APIs</li>
+              <li>Fast Prototyping</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -595,16 +680,17 @@
   <!-- ================= CONTACT ================= -->
   <section id="contact" class="section contact">
     <div class="wrap">
-      <h2>Let's build something<br><span class="grad">worth shipping.</span></h2>
-      <p>Open to collaborations, feedback, or just talking about AI-built things.</p>
-      <a class="btn btn-primary" href="mailto:you@example.com">you@example.com</a>
+      <h2>Have a product or idea in mind?</h2>
+      <p>Let's explore the creative possibilities and bring your next project to life.</p>
+      <!-- Replace you@example.com with your real professional email -->
+      <a class="btn btn-primary" href="mailto:you@example.com">Let's discuss your project <span aria-hidden="true">↗</span></a>
     </div>
   </section>
 
 </main>
 
 <footer>
-  <div class="wrap">© <span id="year"></span> Your Name</div>
+  <div class="wrap">© <span id="year"></span> YN · Independent Creative Practice</div>
 </footer>
 
 <script>
@@ -681,38 +767,63 @@ const SOLEFIT_SVG = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(`
 `);
 
 /* ==============================================================
-   YOUR PROJECTS — ONLY NIKAO & SOLEFIT
+   SELECTED WORK
    ============================================================== */
 const PROJECTS = [
   {
-    title: "Nikao — AI CGI/VFX Agency",
-    year: "2026",
-    category: "AI CGI / VFX",
-    description: "AI-assisted CGI/VFX product films for launch buyers. Tech launch visuals, automotive product reels, and luxury object reveals built around cinematic motion.",
-    tags: ["AI CGI", "VFX", "Product Film", "Next.js", "Vercel"],
+    meta: "2026 · CREATIVE CONCEPT / CGI / VFX",
+    title: "Nikao — Bringing products to life through CGI/VFX.",
+    description: "A creative concept for a CGI/VFX production studio focused on making products stand out through cinematic visual storytelling. The project explores how technology, automotive products and luxury objects can be presented through striking visuals and motion-led experiences.",
+    explores: [
+      "Cinematic product presentation",
+      "CGI/VFX-led visual storytelling",
+      "Creative direction for product films",
+      "Digital presence for a creative studio"
+    ],
+    capabilities: ["Creative Direction", "CGI/VFX", "Product Films", "Web Development"],
     accent: "violet",
     url: "https://nikao-ai-cgi-vfx-agency-site.vercel.app/",
-    media: { type: "auto", fallbackSrc: NIKAO_SVG, alt: "Nikao — Conquer convention." }
+    media: { type: "auto", fallbackSrc: NIKAO_SVG, alt: "Nikao — CGI/VFX creative concept preview" }
   },
   {
-    title: "Solefit — Performance Footwear",
-    year: "2026",
-    category: "E-Commerce / Footwear",
-    description: "Concept storefront for performance footwear featuring exploded product renders, interactive colourway views, indicative pricing, and a launch waitlist.",
-    tags: ["E-Commerce", "Footwear", "Product Render", "Next.js", "Vercel"],
+    meta: "2026 · E-COMMERCE / PRODUCT EXPERIENCE",
+    title: "Solefit — Giving performance footwear a digital presence.",
+    description: "A concept storefront designed to present performance footwear through a focused product experience. Combining product renders, interactive colourway views and a structured shopping interface, the project explores how digital design can make product discovery more engaging.",
+    explores: [
+      "Product-focused visual presentation",
+      "Interactive colourway exploration",
+      "E-commerce interface design",
+      "Product discovery and launch waitlist"
+    ],
+    capabilities: ["Digital Experience", "E-commerce UI", "Product Rendering", "Web Development"],
     accent: "cyan",
     url: "https://solefit-landing.vercel.app/",
-    media: { type: "auto", fallbackSrc: SOLEFIT_SVG, alt: "Solefit — Built for Your Pace." }
+    media: { type: "auto", fallbackSrc: SOLEFIT_SVG, alt: "Solefit — Performance footwear concept storefront preview" }
   }
 ];
 
 /* ==============================================================
-   VIDEOS FROM GOOGLE DRIVE FOLDER
+   CREATIVE FILMS (Google Drive IDs)
    ============================================================== */
 const VIDEOS = [
-  { id: "1_v2Kdpu4WeCNOwVxJa3moszV0CoPCp4F", title: "Portfolio Reel 01", note: "Video Project 13.mp4" },
-  { id: "1y8jsA_0AHM-Cu5lysZYciDLb3ZXYXUlt", title: "Portfolio Reel 02", note: "Video Project 14.mp4" },
-  { id: "1qQxILV1_XNq2rXnSIlTWCL9Lddb5h0Dm", title: "Portfolio Reel 03", note: "Video Project 15.mp4" }
+  {
+    id: "1_v2Kdpu4WeCNOwVxJa3moszV0CoPCp4F",
+    num: "FILM 01",
+    title: "Glass in Motion",
+    caption: "An exploration of glass simulation, fragmentation and motion."
+  },
+  {
+    id: "1y8jsA_0AHM-Cu5lysZYciDLb3ZXYXUlt",
+    num: "FILM 02",
+    title: "Fluid Forms",
+    caption: "A study of fluid dynamics, reflective surfaces and cinematic form."
+  },
+  {
+    id: "1qQxILV1_XNq2rXnSIlTWCL9Lddb5h0Dm",
+    num: "FILM 03",
+    title: "Electric Energy",
+    caption: "Motion-led lighting experiments exploring energy, glow and atmosphere."
+  }
 ];
 
 const ACCENTS = {
@@ -727,10 +838,8 @@ const GLOWS = {
 };
 
 const REDUCED = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-const sleep = ms => new Promise(r => setTimeout(r, ms));
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
-/* Free screenshot services */
 function autoShot(url){
   return "https://image.thum.io/get/width/1400/crop/880/noanimate/" + encodeURIComponent(url);
 }
@@ -738,7 +847,6 @@ function fallbackShot(url){
   return "https://s.wordpress.com/mshots/v1/" + encodeURIComponent(url) + "?w=1400";
 }
 
-/* Open URL: try new tab; if popup blocked (embedded sandbox), go same tab */
 function openProject(url){
   if (!url || url === "#") return;
   let win = null;
@@ -756,32 +864,19 @@ function mediaHTML(p, url, index){
   if (!m) return "";
 
   const type = m.type || (m.src ? "image" : "auto");
-  let inner = "";
-
-  if (type === "video" && m.src){
-    inner = `
-      <video muted loop playsinline preload="none"
-             poster="${esc(m.poster || "")}"
-             data-src="${esc(m.src)}"
-             aria-hidden="true"></video>
-      <span class="media-tag">DEMO</span>`;
-  } else {
-    const src = type === "auto" ? autoShot(url) : (m.src || "");
-    const fb  = type === "auto" ? fallbackShot(url) : "";
-    if (!src) return "";
-    inner = `
-      <img src="${esc(src)}"
-           ${fb ? `data-fallback="${esc(fb)}"` : ""}
-           ${m.fallbackSrc ? `data-final-fallback="${esc(m.fallbackSrc)}"` : ""}
-           alt="${esc(m.alt || p.title + " preview")}"
-           loading="lazy" decoding="async">
-      <span class="media-tag">LIVE PREVIEW</span>`;
-  }
+  const src = type === "auto" ? autoShot(url) : (m.src || "");
+  const fb  = type === "auto" ? fallbackShot(url) : "";
+  if (!src) return "";
 
   return `
     <div class="showcase-media">
       <a href="${esc(url)}" target="_blank" rel="noopener noreferrer" data-open="${esc(url)}" aria-label="${esc(p.title)} — open live site">
-        ${inner}
+        <img src="${esc(src)}"
+             ${fb ? `data-fallback="${esc(fb)}"` : ""}
+             ${m.fallbackSrc ? `data-final-fallback="${esc(m.fallbackSrc)}"` : ""}
+             alt="${esc(m.alt || p.title + " preview")}"
+             loading="lazy" decoding="async">
+        <span class="media-tag">LIVE PREVIEW</span>
       </a>
       <span class="showcase-index" aria-hidden="true">${index}</span>
     </div>`;
@@ -803,13 +898,25 @@ function showcaseHTML(p, i){
       ${mediaHTML(p, url, num)}
       <div class="showcase-content">
         <div class="showcase-meta">
-          <span>${esc(p.year || "")}</span>
-          <span class="dot" aria-hidden="true"></span>
-          <span>${esc(p.category || "")}</span>
+          <span>${esc(p.meta || "")}</span>
         </div>
         <h3><a href="${esc(url)}" target="_blank" rel="noopener noreferrer" data-open="${esc(url)}">${esc(p.title)}</a></h3>
         <p class="showcase-desc">${esc(p.description)}</p>
-        <ul class="tags">${(p.tags || []).map(t => `<li>${esc(t)}</li>`).join("")}</ul>
+
+        <div class="explore-block">
+          <span class="explore-title">What the project explores</span>
+          <ul class="explore-list">
+            ${(p.explores || []).map(item => `<li>${esc(item)}</li>`).join("")}
+          </ul>
+        </div>
+
+        <div class="caps-block">
+          <span class="explore-title">Capabilities demonstrated</span>
+          <ul class="caps-row">
+            ${(p.capabilities || []).map(t => `<li>${esc(t)}</li>`).join("")}
+          </ul>
+        </div>
+
         <div class="showcase-foot">
           <a class="btn-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer" data-open="${esc(url)}">
             Open live site <span aria-hidden="true">↗</span>
@@ -827,7 +934,7 @@ function renderWork(){
   observeReveals(list);
 }
 
-/* ---------------- Video rendering ---------------- */
+/* ---------------- Creative Films with fallback ---------------- */
 function renderVideos(){
   const grid = document.getElementById("video-grid");
   if (!grid) return;
@@ -843,14 +950,42 @@ function renderVideos(){
           loading="lazy"
           referrerpolicy="no-referrer">
         </iframe>
+        <div class="video-fallback">
+          <p>Video preview couldn’t load here in the browser.</p>
+          <a href="https://drive.google.com/file/d/${esc(v.id)}/view"
+             target="_blank" rel="noopener noreferrer">
+            Watch in Google Drive ↗
+          </a>
+        </div>
       </div>
       <div class="video-meta">
+        <span class="film-num">${esc(v.num)}</span>
         <h3>${esc(v.title)}</h3>
-        <p>${esc(v.note)}</p>
-        <a href="https://drive.google.com/file/d/${esc(v.id)}/view" target="_blank" rel="noopener noreferrer">Open in Google Drive <span aria-hidden="true">↗</span></a>
+        <p>${esc(v.caption)}</p>
+        <a href="https://drive.google.com/file/d/${esc(v.id)}/view"
+           target="_blank" rel="noopener noreferrer">
+          Open in Google Drive <span aria-hidden="true">↗</span>
+        </a>
       </div>
     </article>
   `).join("");
+
+  grid.querySelectorAll(".video-frame").forEach(frame => {
+    const fallback = frame.querySelector(".video-fallback");
+    const iframe = frame.querySelector("iframe");
+    let loaded = false;
+
+    iframe.addEventListener("load", () => {
+      loaded = true;
+      setTimeout(() => {
+        if (fallback && !REDUCED) fallback.classList.remove("is-visible");
+      }, 200);
+    });
+
+    setTimeout(() => {
+      if (!loaded && fallback) fallback.classList.add("is-visible");
+    }, 4500);
+  });
 
   observeReveals(grid);
 }
@@ -880,25 +1015,6 @@ function wireMedia(root){
       img.remove();
     });
   });
-
-  root.querySelectorAll(".showcase-media video").forEach(v => {
-    const media = v.closest(".showcase-media");
-    const start = () => {
-      if (!v.src) v.src = v.dataset.src || "";
-      const p = v.play();
-      if (p && p.catch) p.catch(() => {});
-      v.classList.add("is-playing");
-    };
-    const stop = () => {
-      v.pause();
-      try { v.currentTime = 0; } catch (_) {}
-      v.classList.remove("is-playing");
-    };
-    media.addEventListener("pointerenter", start);
-    media.addEventListener("pointerleave", stop);
-    media.addEventListener("focus", start);
-    media.addEventListener("blur", stop);
-  });
 }
 
 /* ---------------- Click behavior ---------------- */
@@ -927,7 +1043,6 @@ function wireCardClicks(root){
   });
 }
 
-/* Cursor-tracking glow */
 list.addEventListener("pointermove", e => {
   const card = e.target.closest(".showcase");
   if (!card) return;
@@ -965,110 +1080,9 @@ window.addEventListener("scroll", updateProgress, { passive: true });
 window.addEventListener("resize", updateProgress);
 updateProgress();
 
-/* ---------------- Hero typewriter ---------------- */
-(function typewriter(){
-  const el = document.getElementById("typed");
-  if (!el) return;
-  const phrases = [
-    "shipping cinematic AI web experiences",
-    "designing concept storefronts with AI",
-    "building fast, friction-free interfaces",
-    "turning ideas into live products"
-  ];
-  if (REDUCED){ el.textContent = phrases[0]; return; }
-  let pi = 0, ci = 0, deleting = false;
-
-  function tick(){
-    const word = phrases[pi];
-    if (!deleting){
-      ci++;
-      el.textContent = word.slice(0, ci);
-      if (ci === word.length){ deleting = true; return setTimeout(tick, 1800); }
-      return setTimeout(tick, 52);
-    }
-    ci--;
-    el.textContent = word.slice(0, ci);
-    if (ci === 0){ deleting = false; pi = (pi + 1) % phrases.length; return setTimeout(tick, 260); }
-    return setTimeout(tick, 24);
-  }
-  setTimeout(tick, 600);
-})();
-
-/* ---------------- Terminal ---------------- */
-const TERM_LINES = [
-  { prompt: true, text: "whoami" },
-  { text: "Your Name — AI builder & interface designer" },
-  { prompt: true, text: "ls work/" },
-  { text: "nikao-ai-cgi-vfx/   solefit-landing/" },
-  { prompt: true, text: "ls videos/" },
-  { text: "Video Project 13.mp4   Video Project 14.mp4   Video Project 15.mp4" },
-  { prompt: true, text: "open contact" },
-  { text: "→ you@example.com" }
-];
-
-let termStarted = false;
-
-function terminalStaticHTML(){
-  return TERM_LINES.map(l =>
-    l.prompt
-      ? `<span class="t-prompt">$ </span><span class="t-cmd">${esc(l.text)}</span>`
-      : `<span class="t-out">${esc(l.text)}</span>`
-  ).join("\n");
-}
-
-async function runTerminal(){
-  if (termStarted) return;
-  termStarted = true;
-  const el = document.getElementById("termBody");
-  if (!el) return;
-
-  if (REDUCED){ el.innerHTML = terminalStaticHTML(); return; }
-
-  el.innerHTML = "";
-  const caret = document.createElement("span");
-  caret.className = "term-caret";
-  el.appendChild(caret);
-
-  for (let li = 0; li < TERM_LINES.length; li++){
-    const line = TERM_LINES[li];
-    let target;
-
-    if (line.prompt){
-      const prompt = document.createElement("span");
-      prompt.className = "t-prompt";
-      prompt.textContent = "$ ";
-      el.insertBefore(prompt, caret);
-
-      target = document.createElement("span");
-      target.className = "t-cmd";
-      el.insertBefore(target, caret);
-    } else {
-      target = document.createElement("span");
-      target.className = "t-out";
-      el.insertBefore(target, caret);
-    }
-
-    for (const ch of line.text){
-      target.textContent += ch;
-      await sleep(ch === " " ? 2 : 7);
-    }
-
-    if (li < TERM_LINES.length - 1){
-      el.insertBefore(document.createElement("br"), caret);
-    }
-    await sleep(line.prompt ? 95 : 45);
-  }
-}
-
-const terminalBox = document.getElementById("terminal-box");
-if (terminalBox){
-  const termObserver = new IntersectionObserver(entries => {
-    entries.forEach(en => { if (en.isIntersecting){ runTerminal(); termObserver.disconnect(); } });
-  }, { threshold: 0.25 });
-  termObserver.observe(terminalBox);
-}
-
-/* ---------------- Hero particle orb ---------------- */
+/* ==============================================================
+   ORIGINAL HERO NETWORK SPHERE
+   ============================================================== */
 (function orb(){
   const canvas = document.getElementById("orb");
   const hero = document.querySelector(".hero");
@@ -1117,8 +1131,8 @@ if (terminalBox){
 
   function draw(){
     const cx = W / 2;
-    const cy = H * 0.46;
-    const scale = Math.min(W * 0.44, H * 0.34);
+    const cy = H * 0.47;
+    const scale = Math.min(W * 0.42, H * 0.33);
     const f = 2.6;
 
     const ry = spin + tiltY;
